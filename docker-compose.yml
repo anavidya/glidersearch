@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: glider
+      POSTGRES_DB: glidersearch
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 5s
+    volumes: [pgdata:/var/lib/postgresql/data]
+
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment: &env
+      GS_DATABASE_URL: postgresql://postgres:glider@db:5432/glidersearch
+    depends_on:
+      db: {condition: service_healthy}
+
+  # one-off: docker compose run --rm harvest
+  # (or, with the stack up: docker compose exec api glidersearch harvest)
+  harvest:
+    build: .
+    command: ["glidersearch", "harvest"]
+    environment: *env
+    depends_on:
+      db: {condition: service_healthy}
+    profiles: [jobs]
+
+volumes:
+  pgdata:

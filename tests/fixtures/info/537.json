@@ -1,0 +1,74 @@
+{
+ "EGODeployment": [
+  {
+   "DEPLOYMENT_ID": 537,
+   "DEPLOYMENT_START_DATE": 20190513,
+   "CAMPAIGNNAME": "ALR Loch Ness May 2019",
+   "PROJNAME": "Oceanids",
+   "PLATFORMMODEL": [
+    {
+     "DDESC": "Autosub Long Range 1500",
+     "PLATFORM_MAKER": "National Oceanography Centre",
+     "PLATFORM_TYPE": "Autosub Long Range",
+     "MODEL_NAME": "Autosub Long Range 1500"
+    }
+   ],
+   "PLATFORMINSTANCE": [
+    {
+     "GLIDER_SERIAL_NO": "ALR_4",
+     "PLATFORM_CODE": "ALR_4",
+     "PLATFORM_FAMILY": "open ocean glider"
+    }
+   ],
+   "SENSORLIST": [
+    {
+     "SENSORMODEL": [
+      {
+       "SENSOR_MODEL": "National Oceanography Centre (NOC) Autosub Long Range {ALR} v2 data logger",
+       "SENSOR_MAKER": "National Oceanography Centre",
+       "MODEL_NAME": "Autosub Long Range v2 {ALR} data logger",
+       "INSTRUMENT_TYPE": "data loggers"
+      }
+     ],
+     "SENSORINSTANCE": [
+      {
+       "SENSOR_SERIAL_NO": "ALR_4"
+      }
+     ],
+     "PARAMETERLIST": []
+    },
+    {
+     "SENSORMODEL": [
+      {
+       "SENSOR_MODEL": "Sea-Bird SBE 52-MP moored profiler CTD",
+       "SENSOR_MAKER": "Sea-Bird Scientific",
+       "MODEL_NAME": "Sea-Bird SBE 52-MP moored profiler CTD",
+       "INSTRUMENT_TYPE": "CTD"
+      }
+     ],
+     "SENSORINSTANCE": [
+      {
+       "SENSOR_SERIAL_NO": "0177"
+      }
+     ],
+     "PARAMETERLIST": [
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/CNDCST01/",
+       "PREFLABEL": "Electrical conductivity of the water body by CTD",
+       "OG1_PARAMETER_URN": "CNDC",
+       "OG1_UOM_UM": "S/m"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/TEMPST01/",
+       "PREFLABEL": "Temperature of the water body by CTD or STD",
+       "OG1_PARAMETER_URN": "TEMP",
+       "OG1_UOM_UM": "degree_Celsius"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

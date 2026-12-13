@@ -1,0 +1,27 @@
+{
+ "_source": "NVS SPARQL 2026-12-10: exact (case-insensitive) prefLabel matches of BODC SENSOR_MODEL in L22 and INSTRUMENT_TYPE in L05",
+ "L22": {
+  "aanderaa 4831 oxygen optode": "TOOL1239",
+  "biospherical instruments qsp-2150 underwater par sensor": "TOOL1305",
+  "kongsberg seaglider m1 glider data logger": "TOOL1185",
+  "national oceanography centre (noc) autosub long range {alr} v2 data logger": "TOOL1515",
+  "national oceanography centre (noc) nitrate and nitrite v5 lab-on-chip (loc) sensor": "TOOL2267",
+  "rbr legato3 ctd": "TOOL1745",
+  "sea-bird ct sail ctd": "TOOL1188",
+  "sea-bird sbe 52-mp moored profiler ctd": "TOOL1231",
+  "sea-bird slocum glider payload {gpctd} ctd": "TOOL1492",
+  "teledyne webb research slocum g1+g2 glider navigation data logger": "TOOL1183",
+  "teledyne webb research slocum g3s glider navigation data logger": "TOOL1746",
+  "wet labs {sea-bird wetlabs} eco puck triplet bb2fl-slc {flbbbb-slc} scattering fluorescence sensor": "TOOL1316",
+  "wet labs {sea-bird wetlabs} eco puck triplet bbfl2-irb scattering fluorescence sensor": "TOOL1311",
+  "wet labs {sea-bird wetlabs} eco puck triplet flbbcd-slc scattering fluorescence sensor": "TOOL1312"
+ },
+ "L05": {
+  "ctd": "130",
+  "data loggers": "DLOG",
+  "dissolved gas sensors": "351",
+  "nutrient analysers": "181",
+  "radiometers": "122",
+  "water temperature sensor": "134"
+ }
+}

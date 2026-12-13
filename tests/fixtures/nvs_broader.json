@@ -1,0 +1,30 @@
+{
+ "_source": "NVS SPARQL https://vocab.nerc.ac.uk/sparql/sparql, 2026-12-09: skos:broader of each P01 term, filtered to P02 and C67",
+ "rows": [
+  ["ADEPZZ01", "P02:AHGT", "Vertical spatial coordinates"],
+  ["ALATZZ01", "P02:ALAT", "Horizontal spatial co-ordinates"],
+  ["ALONZZ01", "P02:ALAT", "Horizontal spatial co-ordinates"],
+  ["BVSFO532", "P02:OPBS", "Optical backscatter"],
+  ["BVSFO700", "P02:OPBS", "Optical backscatter"],
+  ["CCOMD002", "P02:HMSB", "Concentration of organic matter in water bodies"],
+  ["CNDCST01", "P02:CNDC", "Electrical conductivity of the water column"],
+  ["CPHLPR01", "C67:PIGX", "pigments"],
+  ["CPHLPR01", "P02:CPWC", "Chlorophyll pigment concentrations in water bodies"],
+  ["DOXYAAOP", "C67:DOXY", "dissolved oxygen"],
+  ["DOXYAAOP", "P02:DOXY", "Dissolved oxygen parameters in the water column"],
+  ["DWIRRXUD", "P02:VSRW", "Visible waveband radiance and irradiance measurements in the water column"],
+  ["ELTMEP01", "P02:AYMD", "Date and time"],
+  ["FCNTCDOM", "P02:FVLT", "Raw fluorometer output"],
+  ["FCNTRW01", "P02:FVLT", "Raw fluorometer output"],
+  ["NITMPR01", "P02:TMES", "Metadata parameters"],
+  ["NTLOCF01", "C67:NUTS", "nutrients"],
+  ["NTLOCF01", "P02:NTRA", "Nitrate concentration parameters in the water column"],
+  ["OXYSOP01", "C67:DOXY", "dissolved oxygen"],
+  ["OXYSOP01", "P02:DOXY", "Dissolved oxygen parameters in the water column"],
+  ["PRESPR01", "P02:AHGT", "Vertical spatial coordinates"],
+  ["PSALST01", "P02:PSAL", "Salinity of the water column"],
+  ["PTCHEI01", "P02:HEAD", "Platform or instrument orientation"],
+  ["SIGTEQST", "P02:SIGT", "Density of the water column"],
+  ["TEMPST01", "P02:TEMP", "Temperature of the water column"]
+ ]
+}

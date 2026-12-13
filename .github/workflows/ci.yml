@@ -1,0 +1,39 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_HOST_AUTH_METHOD: trust, POSTGRES_DB: glidersearch_test}
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env:
+      GS_TEST_DATABASE_URL: postgresql://postgres@localhost:5432/glidersearch_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -e ".[dev]" bandit pip-audit
+      - name: Tests
+        run: pytest -q
+      - name: Static security scan (fails on medium+)
+        run: bandit -r glidersearch -ll
+      - name: Known-vulnerable dependencies
+        run: pip-audit
+
+  image:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t glidersearch:${{ github.sha }} .
+      - name: Scan image
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: glidersearch:${{ github.sha }}
+          severity: CRITICAL,HIGH
+          exit-code: "1"

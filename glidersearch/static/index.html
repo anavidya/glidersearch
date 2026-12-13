@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glider deployment search</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Glider deployment search</h1>
+      <p class="sub">Find BODC glider deployments by what they measured, where and when. Metadata only: every
+        result links to BODC's own metadata page and downloads.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="ask" role="search" autocomplete="off">
+      <label for="q" class="visually-hidden">Ask a question</label>
+      <input id="q" name="q" type="search" minlength="3" maxlength="300" required
+             placeholder="e.g. nitrate in the North Sea in December 2025">
+      <button type="submit">Search</button>
+    </form>
+    <div id="examples" class="examples" aria-label="Example questions"></div>
+
+    <section id="status" class="status" role="status" aria-live="polite" hidden></section>
+
+    <section id="answer" class="answer" hidden>
+      <p id="answer-text" class="answer-text"></p>
+      <div class="interp">
+        <span class="interp-label">Searched for</span>
+        <ul id="chips" class="chips"></ul>
+        <span id="parser" class="parser"></span>
+      </div>
+      <p id="chip-hint" class="hint" hidden>Remove a condition to widen the search.</p>
+    </section>
+
+    <section id="results" aria-labelledby="results-h" hidden>
+      <h2 id="results-h"></h2>
+      <ol id="list" class="cards"></ol>
+      <button id="more" class="more" type="button" hidden>Show more</button>
+    </section>
+
+    <section id="nearest" aria-labelledby="nearest-h" hidden>
+      <h2 id="nearest-h">Closest matches</h2>
+      <div id="nearest-groups"></div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    Built on the public <a href="https://platforms.bodc.ac.uk/deployment-catalogue/">BODC deployment catalogue</a>
+    metadata and the <a href="https://vocab.nerc.ac.uk/">NERC Vocabulary Server</a>.
+    API: <a href="/docs">REST (OpenAPI)</a>
+  </footer>
+</body>
+</html>

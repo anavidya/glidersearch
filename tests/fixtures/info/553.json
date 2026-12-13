@@ -1,0 +1,155 @@
+{
+ "EGODeployment": [
+  {
+   "DEPLOYMENT_ID": 553,
+   "DEPLOYMENT_START_DATE": 20210214,
+   "CAMPAIGNNAME": "A-68 Iceberg Experiment",
+   "PROJNAME": "A-68 Iceberg Experiment",
+   "PLATFORMMODEL": [
+    {
+     "DDESC": "Teledyne Webb Research Slocum G2 glider",
+     "PLATFORM_MAKER": "Teledyne Webb Research",
+     "PLATFORM_TYPE": "slocum",
+     "MODEL_NAME": "G2"
+    }
+   ],
+   "PLATFORMINSTANCE": [
+    {
+     "GLIDER_SERIAL_NO": "unit_405",
+     "PLATFORM_CODE": "Doombar",
+     "PLATFORM_FAMILY": "open ocean glider"
+    }
+   ],
+   "SENSORLIST": [
+    {
+     "SENSORMODEL": [
+      {
+       "SENSOR_MODEL": "Teledyne Webb Research Slocum G1+G2 Glider Navigation data logger",
+       "SENSOR_MAKER": "Teledyne Webb Research",
+       "MODEL_NAME": "Slocum G1+G2 Glider Navigation data logger",
+       "INSTRUMENT_TYPE": "data loggers"
+      }
+     ],
+     "SENSORINSTANCE": [
+      {
+       "SENSOR_SERIAL_NO": "unit_405"
+      }
+     ],
+     "PARAMETERLIST": [
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/ADEPZZ01/",
+       "PREFLABEL": "Depth (spatial coordinate) relative to water surface in the water body",
+       "OG1_PARAMETER_URN": "GLIDER_DEPTH",
+       "OG1_UOM_UM": "m"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/PTCHEI01/",
+       "PREFLABEL": "Orientation (pitch) of measurement platform by inclinometer",
+       "OG1_PARAMETER_URN": "GLIDER_PITCH",
+       "OG1_UOM_UM": "deg"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/ALATZZ01/",
+       "PREFLABEL": "Latitude north",
+       "OG1_PARAMETER_URN": "LATITUDE",
+       "OG1_UOM_UM": "degree_north"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/ALONZZ01/",
+       "PREFLABEL": "Longitude east",
+       "OG1_PARAMETER_URN": "LONGITUDE",
+       "OG1_UOM_UM": "degree_east"
+      }
+     ]
+    },
+    {
+     "SENSORMODEL": [
+      {
+       "SENSOR_MODEL": "WET Labs {Sea-Bird WETLabs} ECO Puck Triplet FLBBCD-SLC scattering fluorescence sensor",
+       "SENSOR_MAKER": "WET Labs",
+       "MODEL_NAME": "WETLabs ECO Puck Triplet FLBBCD-SLC scattering fluorescence sensor",
+       "INSTRUMENT_TYPE": "radiometers"
+      }
+     ],
+     "SENSORINSTANCE": [
+      {
+       "SENSOR_SERIAL_NO": "3408"
+      }
+     ],
+     "PARAMETERLIST": [
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/CPHLPR01/",
+       "PREFLABEL": "Concentration of chlorophyll-a {chl-a CAS 479-61-8} per unit volume of the water body [particulate >unknown phase] by in-situ chlorophyll fluorometer",
+       "OG1_PARAMETER_URN": "CHLA",
+       "OG1_UOM_UM": "mg/m3"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/CCOMD002/",
+       "PREFLABEL": "Concentration of coloured dissolved organic matter {CDOM Gelbstoff} per unit volume of the water body [dissolved plus reactive particulate phase] by in-situ WET Labs FDOM ECO fluorometer",
+       "OG1_PARAMETER_URN": "CDOM",
+       "OG1_UOM_UM": "ppb"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/BVSFO700/",
+       "PREFLABEL": "Volume scattering coefficient of electromagnetic radiation (700nm wavelength) {Beta} in the water body by in-situ optical backscatter measurement",
+       "OG1_PARAMETER_URN": "BETA_BACKSCATTERING700",
+       "OG1_UOM_UM": "m-1.sr-1"
+      }
+     ]
+    },
+    {
+     "SENSORMODEL": [
+      {
+       "SENSOR_MODEL": "Sea-Bird Slocum Glider Payload {GPCTD} CTD",
+       "SENSOR_MAKER": "Sea-Bird Scientific",
+       "MODEL_NAME": "SBE Slocum Glider Payload (GPCTD) CTD",
+       "INSTRUMENT_TYPE": "water temperature sensor"
+      }
+     ],
+     "SENSORINSTANCE": [
+      {
+       "SENSOR_SERIAL_NO": "9141"
+      }
+     ],
+     "PARAMETERLIST": [
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/CNDCST01/",
+       "PREFLABEL": "Electrical conductivity of the water body by CTD",
+       "OG1_PARAMETER_URN": "CNDC",
+       "OG1_UOM_UM": "S/m"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/PRESPR01/",
+       "PREFLABEL": "Pressure (spatial coordinate) exerted by the water body by profiling pressure sensor and correction to read zero at sea level",
+       "OG1_PARAMETER_URN": "PRES",
+       "OG1_UOM_UM": "decibar"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/TEMPST01/",
+       "PREFLABEL": "Temperature of the water body by CTD or STD",
+       "OG1_PARAMETER_URN": "TEMP",
+       "OG1_UOM_UM": "degree_Celsius"
+      },
+      {
+       "OBJECTTYPE": "parameter",
+       "SDN_PARAMETER_URN": "http://vocab.nerc.ac.uk/collection/P01/current/ELTMEP01/",
+       "PREFLABEL": "Elapsed time relative to 1970-01-01T00:00:00Z",
+       "OG1_PARAMETER_URN": "TIME",
+       "OG1_UOM_UM": "s"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

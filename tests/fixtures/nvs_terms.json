@@ -1,0 +1,521 @@
+{
+ "_source": "NVS SPARQL 2026-12-09: S27/S06 labels of P01 members of glider-relevant P02 groups (count = P01 terms using the label), trimmed to non-housekeeping groups and rows that can pass the term rules plus a few that cannot; group prefLabels",
+ "members": [
+  [
+   "P02:ALKY",
+   "S06",
+   "pH (total scale)",
+   34
+  ],
+  [
+   "P02:ALKY",
+   "S06",
+   "Total alkalinity",
+   16
+  ],
+  [
+   "P02:ALKY",
+   "S06",
+   "pH (NBS scale)",
+   16
+  ],
+  [
+   "P02:ALKY",
+   "S06",
+   "pH (free scale)",
+   10
+  ],
+  [
+   "P02:ALKY",
+   "S06",
+   "pH (seawater scale)",
+   10
+  ],
+  [
+   "P02:ALKY",
+   "S06",
+   "pH (unspecified scale)",
+   10
+  ],
+  [
+   "P02:CNDC",
+   "S06",
+   "Electrical conductivity",
+   30
+  ],
+  [
+   "P02:CPWC",
+   "S06",
+   "Concentration",
+   534
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-a",
+   320
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-b",
+   28
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-c",
+   22
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "divinyl chlorophyll-a",
+   18
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-c1+c2",
+   14
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-c3",
+   14
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-c2",
+   12
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "divinyl chlorophyll-b",
+   12
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-b+divinyl chlorophyll-b",
+   10
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyllide-a",
+   10
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "bacteriochlorophyll-a",
+   8
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-a+divinyl chlorophyll-a",
+   8
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "monovinyl chlorophyll-a",
+   8
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll",
+   6
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-c1",
+   6
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyll-c2-like pigment",
+   6
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "monovinyl chlorophyll-b",
+   6
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "monovinyl chlorophyll-c3",
+   6
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "chlorophyllide-b",
+   4
+  ],
+  [
+   "P02:CPWC",
+   "S27",
+   "bacteriochlorophyll-c+d",
+   2
+  ],
+  [
+   "P02:DOXY",
+   "S27",
+   "oxygen",
+   112
+  ],
+  [
+   "P02:DOXY",
+   "S06",
+   "Concentration",
+   72
+  ],
+  [
+   "P02:DOXY",
+   "S06",
+   "Saturation",
+   30
+  ],
+  [
+   "P02:DOXY",
+   "S06",
+   "Chemical oxygen demand",
+   6
+  ],
+  [
+   "P02:DOXY",
+   "S06",
+   "Partial pressure",
+   2
+  ],
+  [
+   "P02:FVLT",
+   "S06",
+   "Raw signal (voltage)",
+   16
+  ],
+  [
+   "P02:FVLT",
+   "S06",
+   "Raw signal (counts)",
+   8
+  ],
+  [
+   "P02:HMSB",
+   "S06",
+   "Concentration",
+   18
+  ],
+  [
+   "P02:HMSB",
+   "S27",
+   "coloured dissolved organic matter",
+   12
+  ],
+  [
+   "P02:HMSB",
+   "S27",
+   "organic matter",
+   4
+  ],
+  [
+   "P02:HMSB",
+   "S27",
+   "fulvic acid",
+   2
+  ],
+  [
+   "P02:LVLT",
+   "S06",
+   "Raw signal (voltage)",
+   40
+  ],
+  [
+   "P02:LVLT",
+   "S06",
+   "Raw signal (counts)",
+   18
+  ],
+  [
+   "P02:NTRA",
+   "S06",
+   "Concentration",
+   128
+  ],
+  [
+   "P02:NTRA",
+   "S27",
+   "nitrate+nitrite",
+   72
+  ],
+  [
+   "P02:NTRA",
+   "S27",
+   "nitrate",
+   56
+  ],
+  [
+   "P02:OPBS",
+   "S06",
+   "Volume scattering coefficient",
+   18
+  ],
+  [
+   "P02:OXYC",
+   "S06",
+   "Raw signal (voltage)",
+   18
+  ],
+  [
+   "P02:OXYC",
+   "S27",
+   "oxygen",
+   2
+  ],
+  [
+   "P02:PHOS",
+   "S06",
+   "Concentration",
+   68
+  ],
+  [
+   "P02:PHOS",
+   "S27",
+   "phosphate",
+   68
+  ],
+  [
+   "P02:PHYC",
+   "S06",
+   "Concentration",
+   10
+  ],
+  [
+   "P02:PHYC",
+   "S27",
+   "phycoerythrins",
+   8
+  ],
+  [
+   "P02:PHYC",
+   "S27",
+   "phycocyanin",
+   2
+  ],
+  [
+   "P02:PSAL",
+   "S06",
+   "Practical salinity",
+   80
+  ],
+  [
+   "P02:PSAL",
+   "S06",
+   "Salinity",
+   14
+  ],
+  [
+   "P02:RFVL",
+   "S06",
+   "Speed",
+   48
+  ],
+  [
+   "P02:RFVL",
+   "S06",
+   "Eastward velocity",
+   42
+  ],
+  [
+   "P02:RFVL",
+   "S06",
+   "Northward velocity",
+   42
+  ],
+  [
+   "P02:RFVL",
+   "S06",
+   "Direction (towards)",
+   34
+  ],
+  [
+   "P02:RFVL",
+   "S06",
+   "Radial velocity (away from)",
+   12
+  ],
+  [
+   "P02:TCNT",
+   "S06",
+   "Raw signal (counts)",
+   16
+  ],
+  [
+   "P02:TCO2",
+   "S06",
+   "Concentration",
+   58
+  ],
+  [
+   "P02:TCO2",
+   "S27",
+   "total inorganic carbon",
+   44
+  ],
+  [
+   "P02:TCO2",
+   "S06",
+   "Saturation state",
+   10
+  ],
+  [
+   "P02:TCO2",
+   "S27",
+   "carbonate",
+   8
+  ],
+  [
+   "P02:TCO2",
+   "S27",
+   "aragonite",
+   6
+  ],
+  [
+   "P02:TCO2",
+   "S27",
+   "bicarbonate",
+   6
+  ],
+  [
+   "P02:TCO2",
+   "S27",
+   "calcite",
+   4
+  ],
+  [
+   "P02:TEMP",
+   "S06",
+   "Temperature",
+   166
+  ],
+  [
+   "P02:TEMP",
+   "S06",
+   "Temperature (ITS-90)",
+   22
+  ],
+  [
+   "P02:TEMP",
+   "S06",
+   "Potential temperature",
+   8
+  ],
+  [
+   "P02:TEMP",
+   "S06",
+   "Temperature (IPTS-68)",
+   6
+  ],
+  [
+   "P02:TEMP",
+   "S06",
+   "Conservative temperature",
+   2
+  ],
+  [
+   "P02:TSED",
+   "S06",
+   "Turbidity",
+   30
+  ],
+  [
+   "P02:TSED",
+   "S06",
+   "Mass concentration",
+   22
+  ],
+  [
+   "P02:TSED",
+   "S06",
+   "Concentration",
+   18
+  ],
+  [
+   "P02:TSED",
+   "S27",
+   "calcium carbonate",
+   10
+  ],
+  [
+   "P02:TSED",
+   "S27",
+   "nitrogen",
+   8
+  ],
+  [
+   "P02:TSED",
+   "S06",
+   "Abundance",
+   6
+  ],
+  [
+   "P02:TVLT",
+   "S06",
+   "Raw signal (voltage)",
+   54
+  ],
+  [
+   "P02:TVLT",
+   "S06",
+   "Raw signal (counts)",
+   20
+  ],
+  [
+   "P02:VSRW",
+   "S06",
+   "Depth",
+   2
+  ]
+ ],
+ "labels": {
+  "P02:ALKY": "Alkalinity, acidity and pH of the water column",
+  "P02:CNDC": "Electrical conductivity of the water column",
+  "P02:CPWC": "Chlorophyll pigment concentrations in water bodies",
+  "P02:DOXY": "Dissolved oxygen parameters in the water column",
+  "P02:EPSI": "Turbulence in the water column",
+  "P02:EPSV": "Raw turbulence sensor output",
+  "P02:FVLT": "Raw fluorometer output",
+  "P02:HMSB": "Concentration of organic matter in water bodies",
+  "P02:LVLT": "Raw light meter output",
+  "P02:NTRA": "Nitrate concentration parameters in the water column",
+  "P02:NTRZ": "Nitrate+nitrite concentration parameters in the water column",
+  "P02:OPBS": "Optical backscatter",
+  "P02:OXYC": "Raw oxygen sensor output",
+  "P02:PHOS": "Phosphate concentration parameters in the water column",
+  "P02:PHYC": "Phycobolin pigment concentrations in the water column",
+  "P02:PSAL": "Salinity of the water column",
+  "P02:RFVL": "Horizontal velocity of the water column (currents)",
+  "P02:SIGT": "Density of the water column",
+  "P02:TCNT": "Raw temperature and/or salinity instrument output",
+  "P02:TCO2": "Total dissolved inorganic carbon (TCO2) concentration in the water column",
+  "P02:TEMP": "Temperature of the water column",
+  "P02:TSED": "Concentration of suspended particulate material in the water column",
+  "P02:TVLT": "Raw suspended particulate material concentration sensor output",
+  "P02:VSRW": "Visible waveband radiance and irradiance measurements in the water column",
+  "P02:WBRX": "Water body redox potential",
+  "C67:NUTS": "nutrients",
+  "C67:PIGX": "pigments",
+  "C67:DOXY": "dissolved oxygen"
+ }
+}
